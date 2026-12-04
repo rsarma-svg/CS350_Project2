@@ -5,3 +5,6 @@ python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 '''
+
+1. Run data.py once
+2. Run split.py once
