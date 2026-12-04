@@ -6,5 +6,6 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 '''
 
-1. Run data.py once
+1. Run prepare_data.py once
 2. Run split.py once
+3. 
