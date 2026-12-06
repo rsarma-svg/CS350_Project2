@@ -1,5 +1,5 @@
 import torch
-
+import argparse
 from PIL import Image
 from dataset import val_test_preprocess
 
@@ -18,3 +18,5 @@ def predict(model, image_path, countries, device):
         prediction = output.argmax(dim=1).item()
 
     return countries[prediction]
+
+# need to add main to load the model and call predict function here after model training with frozen feature classifier or fine-tuned resnet
