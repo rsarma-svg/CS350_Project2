@@ -3,3 +3,5 @@ data/
 .DS_Store
 __pycache__/
 majority_baseline_confusion_matrix.png
+checkpoints/
+*_confusion_matrix.png
