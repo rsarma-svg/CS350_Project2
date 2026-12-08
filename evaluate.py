@@ -37,6 +37,17 @@ def evaluate(y_true, y_pred, countries, model_name):
         cmap="Blues",
         ax=ax
     )
+    
+    cm = display.confusion_matrix
+    country_accuracy = cm.diagonal() / cm.sum(axis=1)
+    ranked = sorted(zip(country_accuracy, countries))
+    print("3 hardest countries:")
+    for acc, country in ranked[:3]:
+        print(f"{country}: {acc:.4f}")
+    print("3 easiest countries:")
+    for acc, country in ranked[-3:]:
+        print(f"{country}: {acc:.4f}")
+    
     fig.colorbar(display.im_, ax=ax, shrink=0.74, pad=0.02)
     ax.tick_params(labelsize=8)
     plt.title(model_name)
