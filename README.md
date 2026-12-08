@@ -32,6 +32,13 @@ from model import load_model
 model, countries, info = load_model("checkpoints/resnet50_finetuned.pt", device)
 ```
 
+Run `python predict.py` to classify a single image with a trained model. Pass the image path with `--image` and a checkpoint saved by `train.py` with `--checkpoint`. Both arguments are required.
+
+```bash
+python predict.py --image path/to/image.jpg --checkpoint checkpoints/resnet50_finetuned.pt
+```
+
+Run `python evaluate.py` to save the majority baseline and model confusion matrices to `figures/`.
 
 
 

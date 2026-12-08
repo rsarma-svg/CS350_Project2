@@ -2,6 +2,8 @@ import torch
 import argparse
 from PIL import Image
 from dataset import val_test_preprocess
+from model import load_model
+from train import get_device
 
 
 def predict(model, image_path, countries, device):
@@ -19,4 +21,17 @@ def predict(model, image_path, countries, device):
 
     return countries[prediction]
 
-# need to add main to load the model and call predict function here after model training with frozen feature classifier or fine-tuned resnet
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    # add argument for image and checkpoint path
+    parser.add_argument("--image", required=True)
+    parser.add_argument("--checkpoint", required=True)
+    args = parser.parse_args()
+
+    device = get_device()
+
+    model, countries, info = load_model(args.checkpoint, device)
+
+    country = predict(model, args.image, countries, device)
+
+    print(f"Predicted country: {country}")
