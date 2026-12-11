@@ -157,7 +157,7 @@ def main():
     parser = argparse.ArgumentParser(description="Train ResNet country classifiers")
     parser.add_argument("--models", nargs="+", default=list(ARCHITECTURES), choices=list(ARCHITECTURES))
     parser.add_argument("--modes", nargs="+", default=["frozen", "finetuned"], choices=["frozen", "finetuned"])
-    parser.add_argument("--epochs", type=int, default=10)
+    parser.add_argument("--epochs", type=int, default=20)
     parser.add_argument("--batch-size", type=int, default=32)
     parser.add_argument("--lr", type=float, default=1e-3)
     parser.add_argument("--patience", type=int, default=3)
