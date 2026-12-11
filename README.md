@@ -59,3 +59,8 @@ References:
 - Python PIL .save(): https://www.geeksforgeeks.org/python/python-pil-image-save-method/
 - Python List Files: https://www.geeksforgeeks.org/python/python-list-all-files-in-directory-and-subdirectories/
 - Python Moving Files: https://www.geeksforgeeks.org/python/how-to-move-files-and-directories-in-python/
+
+4. Scikit-learn Documentation
+- Accuracy Score: https://scikit-learn.org/stable/modules/generated/sklearn.metrics.accuracy_score.html
+- F1 Score: https://scikit-learn.org/stable/modules/generated/sklearn.metrics.f1_score.html
+- Confusion Matrix Display: https://scikit-learn.org/stable/modules/generated/sklearn.metrics.ConfusionMatrixDisplay.html
